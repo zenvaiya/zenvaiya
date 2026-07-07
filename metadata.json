@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Zenvaiya",
+  "description": "A luxury minimal e-commerce experience offering organic wellness, botanical skincare, and gold-accented lifestyle essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
